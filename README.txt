@@ -1,13 +1,18 @@
-RAWAQ — Arabic Cafe Website
+RAWAQ — REIMAGINED
+===================
+نسخة جديدة بالكامل بتصميم داكن فاخر ومتجاوب.
 
-Files:
-- index.html : website structure
-- style.css : responsive black/charcoal and off-white design
-- script.js : menu categories, prices, search and filtering
+الملفات:
+- index.html : الصفحة الرئيسية
+- style.css : التصميم
+- app.js : التفاعل والتنقل والبحث
+- menu.js : الأصناف والأسعار
+- icon.svg : أيقونة الموقع
 
-To publish on GitHub Pages:
-1. Upload all three files to the root of your repository.
-2. Open Settings > Pages.
-3. Select Deploy from a branch, choose main and /(root), then Save.
+النشر على GitHub Pages:
+1) فك ضغط RAWAQ_REIMAGINED.zip.
+2) ارفع كل الملفات الموجودة داخل المجلد إلى جذر مستودع RAWAQ.
+3) وافق على استبدال الملفات القديمة.
+4) اضغط Commit changes وانتظر تحديث GitHub Pages.
 
-Note: Menu items and prices were transcribed from the seven-page menu scan. Some low-resolution/unclear items may need a final human proofread against the original printed menu before public launch. Prices are displayed in EGP.
+ملاحظة: أسماء وأسعار الأصناف من تفريغ المنيو المصوّر المرسل. يُفضّل مراجعة تهجئة الأسماء قبل النشر النهائي لأن المصدر صور ممسوحة ضوئيًا.
